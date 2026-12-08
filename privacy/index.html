@@ -39,8 +39,7 @@ footer{margin-top:40px;padding-top:16px;border-top:1px solid var(--border);color
 <h3>2.1 Account and sign-in information</h3>
 <ul>
 <li><strong>Email address and password.</strong> Early access is by invitation. You sign in with the email address your invitation was sent to. Passwords are handled by our authentication provider (Supabase).</li>
-<li><strong>Sign in with Apple.</strong> Apple gives us an identifier for your Apple account and an email address. That email may be an Apple "Hide My Email" relay address. The iOS app asks Apple for the email only. To meet Apple's account-deletion requirements, our server keeps an encrypted copy of the Apple sign-in token. We use it only to revoke your Sign in with Apple connection when you delete your account, and we destroy it once revocation is confirmed.</li>
-<li><strong>Sign in with Google.</strong> When you choose Google sign-in, you sign in on Google's page in the system browser. Our authentication provider (Supabase) then receives the account details Google shares for sign-in, such as your email address.</li>
+<li><strong>Sign-in method.</strong> You sign in with your email address and password. If we add other sign-in methods later, we will update this policy.</li>
 <li><strong>Account identifier and role.</strong> We assign each account an internal user ID and one or more roles: homeowner, HOA manager, real estate agent, contractor, or administrator.</li>
 </ul>
 <h3>2.2 Profile information</h3>
@@ -72,8 +71,8 @@ footer{margin-top:40px;padding-top:16px;border-top:1px solid var(--border);color
 </ul>
 <h3>2.6 Reports and blocks</h3>
 <ul>
-<li><strong>Reports:</strong> when you use <strong>Report or block</strong> on a bid or request, we store the reason you chose, any optional details you add, the reported item and its author, and the report's status (open, reviewed, or dismissed). Our team reviews reports.</li>
-<li><strong>Blocks:</strong> when you block a user, we store who blocked whom so the app can hide that user's requests and bids from you.</li>
+<li><strong>Reports:</strong> reports are stored. When you use <strong>Report or block</strong> on a bid or request, we store the reason you chose, any optional details you add, the reported item and its author, and the report's status (open, reviewed, or dismissed). Our team reviews reports.</li>
+<li><strong>Blocks:</strong> blocks are stored. When you block a user, we store who blocked whom so the app can hide that user's requests and bids from you.</li>
 <li>To report a review or other content, or if an in-app report can't be sent, email <a href="mailto:support@katotechconsulting.com">support@katotechconsulting.com</a>.</li>
 </ul>
 <h3>2.7 Notifications</h3>
@@ -83,10 +82,12 @@ footer{margin-top:40px;padding-top:16px;border-top:1px solid var(--border);color
 <li><strong>The iOS app can't take payments or start checkout.</strong> Payment screens are turned off in the current iOS release, and the app has no way to charge a card.</li>
 <li><strong>Website payment testing</strong> uses <strong>Stripe</strong> in <strong>sandbox (test) mode only</strong>. In that mode, we record sandbox transaction details such as amounts, platform commission, consent to the terms, and payment status. No real money moves.</li>
 <li>If we turn on real payments later, we will update this policy and the App Store privacy information first.</li>
+<li><strong>Booked job amounts and earnings:</strong> in the app, contractors can see the booked amounts of their jobs and estimated earnings, including gross booked revenue and platform commission. These are records of awarded work. They are not payments made through the app.</li>
 </ul>
 <h3>2.9 Location</h3>
 <ul>
 <li><strong>The iOS app doesn't collect your device location</strong> and doesn't ask for location permission.</li>
+<li><strong>ZIP codes:</strong> we collect the ZIP codes you enter, such as the service ZIP on a request, a community's ZIP, and a contractor's service ZIP codes. We use them to match requests with local contractors who serve that area. A ZIP code is an approximate (coarse) location, not your device location.</li>
 <li><strong>Website only:</strong> a contractor can choose to share their device's current position for an assigned job, while the page is open. It is visible to the job's organizer and to customers who opted in. Sharing stops when the page is closed or hidden, when the job ends, or when the contractor stops it. The shared position expires after two minutes without an update.</li>
 </ul>
 <h3>2.10 Information collected automatically</h3>
@@ -129,23 +130,13 @@ footer{margin-top:40px;padding-top:16px;border-top:1px solid var(--border);color
 <tbody>
 <tr>
 <td><strong>Supabase</strong></td>
-<td>Database, user authentication (email, Google, Apple), file storage, and account-setup emails</td>
+<td>Database, user authentication (email and password), file storage, and account-setup emails</td>
 <td>Account, profile, property, marketplace, invitation, and notification data</td>
 </tr>
 <tr>
 <td><strong>Cloudflare</strong></td>
-<td>Hosts the Hey Blockmate web application and our server functions, including the Sign in with Apple service and the account-deletion record</td>
+<td>Hosts the Hey Blockmate web application and our server functions, including the account-deletion record</td>
 <td>Data sent to and from the Service; an internal account ID and deletion stage for deletion records</td>
-</tr>
-<tr>
-<td><strong>Apple</strong></td>
-<td>Sign in with Apple, and revocation of that sign-in when an account is deleted</td>
-<td>Apple account identifier, email (possibly a relay address), sign-in token</td>
-</tr>
-<tr>
-<td><strong>Google</strong></td>
-<td>Google sign-in</td>
-<td>Email address and Google sign-in account details</td>
 </tr>
 <tr>
 <td><strong>Resend</strong></td>
