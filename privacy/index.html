@@ -24,8 +24,8 @@ footer{margin-top:40px;padding-top:16px;border-top:1px solid var(--border);color
 <body>
 <main>
 <h1>Hey Blockmate Privacy Policy</h1>
-<p><strong>Effective date:</strong> December 8, 2026<br>
-<strong>Last updated:</strong> December 8, 2026</p>
+<p><strong>Effective date:</strong> «PUBLISH DATE - TO BE SET AT MERGE»<br>
+<strong>Last updated:</strong> «PUBLISH DATE - TO BE SET AT MERGE»</p>
 <p>Hey Blockmate ("Hey Block Mate", "we", "us", or "our") is a neighborhood marketplace for home and property services. It is operated by <strong>Kato Technology Consulting LLC</strong>. Homeowners, HOA managers, and real estate agents post service requests. Contractors submit bids, including group prices when several homes take part. The buyer compares the bids and awards the work.</p>
 <p>This policy explains what information we collect through the Hey Blockmate iOS app and the related Hey Blockmate website (together, the "Service"), how we use and share it, and the choices you have.</p>
 <p>This policy covers Hey Blockmate only. It is separate from the Kato Technology Consulting website privacy notice, which covers katotechconsulting.com and not Hey Blockmate accounts or marketplace activity.</p>
@@ -135,8 +135,8 @@ footer{margin-top:40px;padding-top:16px;border-top:1px solid var(--border);color
 </tr>
 <tr>
 <td><strong>Cloudflare</strong></td>
-<td>Hosts the Hey Blockmate web application and our server functions, including the account-deletion record</td>
-<td>Data sent to and from the Service; an internal account ID and deletion stage for deletion records</td>
+<td>Hosts the Hey Blockmate web application and our server functions, including the system that keeps a receipt of account deletion steps</td>
+<td>Data sent to and from the Service. For deletion receipts: your account ID and the stage the deletion reached, stored under a coded identifier.</td>
 </tr>
 <tr>
 <td><strong>Resend</strong></td>
@@ -163,11 +163,14 @@ footer{margin-top:40px;padding-top:16px;border-top:1px solid var(--border);color
 <h2>8. How long we keep information</h2>
 <ul>
 <li>We keep your account information while your account is active.</li>
-<li>When you ask us to delete your account, we follow Section 9.</li>
+<li>When you ask us to delete your account, we follow Section 9. Section 9 explains what we delete, what we hold for review, and what can remain.</li>
 <li>HOA invitation abuse-prevention records (hashed IP addresses) are deleted after about a day.</li>
-<li>Records of deletion requests, including an internal account ID, are kept so we can confirm the deletion was completed.</li>
+<li><strong>Deletion record.</strong> After you delete your account we keep a record that the deletion happened: your account ID, when you asked us to delete, when we finished, and whether your account was linked to Sign in with Apple. We have not set a fixed period for this record.</li>
+<li><strong>Deletion receipt.</strong> Our hosting provider also keeps a receipt that lists the stages your deletion has reached (request received, private data removed, login closed, completed). The receipt is stored under a coded identifier and includes your account ID. We have not set a fixed period for it.</li>
+<li><strong>Backups.</strong> We back up our database as a whole. Backup copies expire on a schedule set by our database provider, and your data can still be in a backup copy for about 5 days after your deletion is completed. We do not remove individual accounts from backup copies.</li>
+<li><strong>Logs.</strong> Our database, hosting and security providers keep technical and security logs. These can include your email address, IP address or account ID, for example when you sign in. We cannot promise to remove entries from these logs when you delete your account, and they are kept on each provider's schedule.</li>
 </ul>
-<p>We don't currently set a fixed retention period for other records. We keep them for as long as needed to provide the Service, to maintain accurate marketplace, contract, and financial records, or as required by law.</p>
+<p>We don't currently set a fixed retention period for other records. We keep them for as long as needed to provide the Service and to maintain accurate marketplace, contract, and financial records.</p>
 <h2>9. Deleting your account</h2>
 <p><strong>In the iOS app:</strong></p>
 <ol>
@@ -176,14 +179,41 @@ footer{margin-top:40px;padding-top:16px;border-top:1px solid var(--border);color
 <li>Tap <strong>Request account deletion</strong>.</li>
 </ol>
 <p>For security, you need to have signed in recently. If the request can't be confirmed, sign out, sign in again, and try once more.</p>
-<p>You can also ask us to delete your account by emailing support@katotechconsulting.com from the email address on your account.</p>
-<p><strong>What happens:</strong></p>
+<p>If you can't delete your account in the app, contact us at support@katotechconsulting.com.</p>
+<p><strong>What happens right away</strong></p>
+<p>We record your request, and the app signs you out. For most accounts, your access ends immediately and the account can no longer sign in to the marketplace. If your account was created with Sign in with Apple in an earlier version, your access might continue until we have revoked the app's Sign in with Apple connection. We do that ourselves, not instantly, using the Apple token we stored for that purpose, and then delete that stored token.</p>
+<p><strong>Then one of two things happens</strong></p>
+<p><strong>1. If your account is not linked to records we hold for review (see below),</strong> we delete your private account data. That includes your private address, household instructions, in-app notifications, any contractor location shares, community memberships and roles; your avatar record; any contractor ads; any recruitment links you created that no one else signed up through, and any sign-ups you made through recruitment links; property sandbox preparations you own; your participation in requests you hadn't committed to and where you hadn't accepted a bid or terms; and invitations you created that no one else redeemed. We clear your profile name. We replace your email address on your early-access and HOA invitation records with a placeholder and revoke those invitations. Invitations you created that someone else redeemed stay, with your account no longer linked to them. After that we close your sign-in login so it can't be used again.</p>
+<p><strong>2. If your account is linked to any of the records below, we do not delete your stored personal data while it is held.</strong> Instead, your account is held and a person reviews it. While it is held, your stored personal data stays in place, including your private details, and there is no fixed deadline for that review. Your access still ends right away for most accounts (for Sign in with Apple accounts, see above).</p>
+<p>The records that hold an account include:</p>
 <ul>
-<li>We record your deletion request and sign you out. The account can no longer sign in to the marketplace.</li>
-<li>If your account was created with Sign in with Apple in an earlier version, we use the encrypted Apple token we stored to <strong>revoke the app's Sign in with Apple connection</strong>, and then destroy that stored token.</li>
-<li>We then delete private account data: your private address, household instructions, avatar, in-app notifications, any contractor location shares, community memberships, and roles. We clear your profile name. We replace the email address on your early-access and HOA invitation records with a placeholder and revoke those invitations. We then delete your sign-in credentials.</li>
-<li><strong>Some records may be kept.</strong> The app tells you that "Certain financial and contract records may be retained where required." If your account is linked to requests you created, jobs, reviews, contractor profiles, communities or property groups you manage, or accepted contract terms, we review those records before we finish the deletion, so that contract and financial history stays accurate. Records we need to keep for that reason, or that the law requires us to keep, may be kept after your account is deleted, without your private contact details where we can remove them. We keep them for as long as needed for that purpose or as required by law.</li>
+<li>requests you created;</li>
+<li>jobs you have as a contractor;</li>
+<li>reviews you wrote, or reviews of your work as a contractor;</li>
+<li>a contractor profile;</li>
+<li>communities or property groups you manage;</li>
+<li>participation in a request where you committed, or accepted terms or a bid;</li>
+<li>bids, ledger and payment records, referrals, and saved copies ("snapshots") of requests;</li>
+<li>sign-ups by other people through a recruitment link you created;</li>
+<li>uploaded files linked to your account, such as an avatar picture, until they are removed;</li>
+<li>property sandbox preparations where you are the payer or the contractor;</li>
+<li>an early-access waitlist entry that uses your email address;</li>
+<li>a Sign in with Apple connection that still has to be revoked;</li>
+<li>anything else we find that is linked to your account ID and that we can't safely separate from it.</li>
 </ul>
+<p>These are records that other people rely on, or that we can't safely separate from your account. An account can also be held for a step that has to be finished first, such as revoking a Sign in with Apple connection.</p>
+<p><strong>How long it takes</strong></p>
+<p>We don't set a fixed time for completing a deletion. An account that is held for review has no fixed deadline. We do not send a separate confirmation when your deletion is complete.</p>
+<p><strong>What can remain after your deletion is complete</strong></p>
+<ul>
+<li><strong>The deletion record and receipt</strong> described in Section 8, which include your account ID.</li>
+<li><strong>An emptied profile entry</strong> with your account ID and the date it was created.</li>
+<li><strong>Invitation records</strong> where you were the invited person, with your email replaced by a placeholder and the invitation revoked.</li>
+<li><strong>A placeholder login record.</strong> Our login provider keeps a record for your closed login, with your email address replaced by a coded version of it. We do not treat that record as part of your active account.</li>
+<li><strong>Backup copies</strong> of our database (Section 8).</li>
+<li><strong>Logs</strong> kept by our providers, which can include your email address, IP address or account ID (Section 8). We cannot promise to remove entries from them.</li>
+</ul>
+<p>If you have questions about a deletion, contact support@katotechconsulting.com.</p>
 <h2>10. Security</h2>
 <p>We use safeguards that include encrypted HTTPS connections, database access rules that limit each user to the data they're allowed to see, hashed invitation codes, encrypted storage of any Apple sign-in tokens kept for accounts created with Sign in with Apple in an earlier version, and on-device Keychain storage for your app sign-in. No system is completely secure, so we can't guarantee absolute security.</p>
 <h2>11. Children</h2>
@@ -193,14 +223,14 @@ footer{margin-top:40px;padding-top:16px;border-top:1px solid var(--border);color
 <ul>
 <li><strong>know or access</strong> the personal information we hold about you;</li>
 <li><strong>correct</strong> inaccurate information;</li>
-<li><strong>delete</strong> your information (see Section 9);</li>
+<li><strong>delete</strong> your information. You can request account deletion in the app wherever you live (see Section 9);</li>
 <li><strong>receive a copy</strong> of your information in a portable format;</li>
 <li><strong>opt out</strong> of the sale or sharing of personal information or targeted advertising. We don't sell or share personal information for these purposes;</li>
 <li><strong>withdraw consent</strong> where we rely on it, such as early-access update emails;</li>
 <li><strong>not be discriminated against</strong> for exercising your privacy rights.</li>
 </ul>
 <p>This includes rights under laws such as the California Consumer Privacy Act (CCPA/CPRA) and, where it applies, the EU/UK General Data Protection Regulation (GDPR).</p>
-<p>To make a request, email support@katotechconsulting.com, or delete your account in the app. We may need to verify your identity, usually by confirming that the request comes from the email address on your account. You may use an authorized agent where the law allows. If we decline a request, you may appeal by replying to our decision.</p>
+<p>To make a request other than account deletion, email support@katotechconsulting.com. To delete your account, use the app (Section 9); if you can't, contact us. We may need to verify your identity, usually by confirming that the request comes from the email address on your account. You may use an authorized agent where the law allows. If we decline a request, you may appeal by replying to our decision.</p>
 <h2>13. International users</h2>
 <p>The Service is operated from the United States. If you use it from another country, your information will be processed in the United States.</p>
 <h2>14. Changes to this policy</h2>
